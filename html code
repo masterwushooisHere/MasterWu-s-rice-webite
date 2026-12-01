@@ -1,9 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <style>
-    /* Add your CSS styling rules here */
-  </style>
+<link rel="stylesheet" href="css code">
 </head>
 <body>
   <h2>Introduction to rice</h2>

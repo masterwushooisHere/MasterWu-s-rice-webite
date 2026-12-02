@@ -2,10 +2,18 @@
 <html>
 <head>
   <title>Rice history</title>
-  <link rel="stylesheet" href="css-code.css">
+  <link rel="stylesheet" href="css code">
 </head>
 <body>
+  <nav aria-label="Main navigation">
+    <ul>
+      <li><a href="html%20code%20for%20homepage">Home</a></li>
+      <li><a href="html%20code%20for%20history%20of%20rice">history</a></li>
+      <li><a href="html%20code%20for%20source">source</a></li>
+      <li><a href="html%20code%20for%20different%20foods%20made%20with%20rice">different foods</a></li>
+    </ul>
+  </nav>
   <h2>Rice News</h2>
-  <p>The history of rice is an ancient, dating around 3000 years ago was when rice was introduced to Japan.</p>
+  <p>News content goes here.</p>
 </body>
 </html>

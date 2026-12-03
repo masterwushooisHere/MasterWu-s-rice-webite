@@ -1,19 +1,20 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>Rice history</title>
-  <link rel="stylesheet" href="css code">
+<title>Rice history</title>
+<link rel="stylesheet" href="css code">
 </head>
 <body>
-  <nav aria-label="Main navigation">
-    <ul>
-      <li><a href="html%20code%20for%20homepage">Home</a></li>
-      <li><a href="html%20code%20for%20history%20of%20rice">history</a></li>
-      <li><a href="html%20code%20for%20source">source</a></li>
-      <li><a href="html%20code%20for%20different%20foods%20made%20with%20rice">different foods</a></li>
-    </ul>
-  </nav>
-  <h2>Rice News</h2>
-  <p>News content goes here.</p>
+<nav aria-label="Main navigation">
+<ul>
+<li><a href="html%20code%20for%20homepage">Home</a></li>
+<li><a href="html%20code%20for%20history%20of%20rice">history</a></li>
+<li><a href="html%20code%20for%20source">source</a></li>
+<li><a href="html%20code%20for%20different%20foods%20made%20with%20rice">different foods</a></li>
+</ul>
+</nav>
+<h2>Rice News</h2>
+<p>News content goes here.</p>
+<img src="<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4tcTwwaWHV7bqDQSQIk80bkIrqILB5IEFulz89tpKGg&amp;s=10" alt="people eating rice" width="200" height="250">
 </body>
 </html>

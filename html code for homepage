@@ -4,15 +4,15 @@
 <link rel="stylesheet" href="css code">
 </head>
 <body>
-  <nav aria-label="Main navigation">
-    <ul>
-      <li><a href="html%20code%20for%20homepage">Home</a></li>
-      <li><a href="html%20code%20for%20history%20of%20rice">history</a></li>
-      <li><a href="html%20code%20for%20source">source</a></li>
-      <li><a href="html%20code%20for%20different%20foods%20made%20with%20rice">different foods</a></li>
-    </ul>
-  </nav>
-  <h1>Introduction to rice</h1>
-  <p>Rice is a thing many cultares used. Especially in japan, but one thing is unkown when was it made and what was it first used as? This site will show you the history of rice and the significance.  </p>
+<nav aria-label="Main navigation">
+<ul>
+<li><a href="html%20code%20for%20homepage">Home</a></li>
+<li><a href="html%20code%20for%20history%20of%20rice">history</a></li>
+<li><a href="html%20code%20for%20source">source</a></li>
+<li><a href="html%20code%20for%20different%20foods%20made%20with%20rice">different foods</a></li>
+</ul>
+</nav>
+<h1>Introduction to rice</h1>
+<p>Rice is a thing many cultares used. Especially in japan, but one thing is unkown when was it made and what was it first used as? This site will show you the history of rice and the significance.  </p>
 </body>
 </html>

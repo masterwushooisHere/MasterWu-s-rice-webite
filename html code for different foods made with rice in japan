@@ -4,15 +4,16 @@
 <link rel="stylesheet" href="css code">
 </head>
 <body>
-  <nav aria-label="Main navigation">
-    <ul>
-      <li><a href="html%20code%20for%20homepage">Home</a></li>
-      <li><a href="html%20code%20for%20history%20of%20rice">history</a></li>
-      <li><a href="html%20code%20for%20source">source</a></li>
-      <li><a href="html%20code%20for%20different%20foods%20made%20with%20rice">different foods</a></li>
-    </ul>
-  </nav>
-  <h1>Different foods</h1>
-  <p>Rice is a thing many cultares used but in ancient japan rice was used for many foods like plain rice or (gohan), mixed-grain meals, early sushi, mochi rice cakes, early fermented fish (narezushi), and sake (rice wine).</p>
+<nav aria-label="Main navigation">
+<ul>
+<li><a href="html%20code%20for%20homepage">Home</a></li>
+<li><a href="html%20code%20for%20history%20of%20rice">history</a></li>
+<li><a href="html%20code%20for%20source">source</a></li>
+<li><a href="html%20code%20for%20different%20foods%20made%20with%20rice">different foods</a></li>
+</ul>
+</nav>
+<h1>Different foods</h1>
+<p>Rice is a thing many cultares used but in ancient japan rice was used for many foods like plain rice or (gohan), mixed-grain meals, early sushi, mochi rice cakes, early fermented fish (narezushi), and sake (rice wine).</p>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDEMMu5hHr7L-25DVfBB6TFTBeooa3gg3KyIv8qBMtgA&amp;s=10" alt="A bowl of rice">
 </body>
 </html>
